@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIRED CUT — Video Editing & Postproduction</title>
+  <meta name="description" content="TIRED CUT — video editor for long-form and short-form content. Sound design, color grading, gaming edits. DaVinci Resolve certified.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#top" class="logo">TIRED<span>CUT</span></a>
+    <div class="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#certs" data-i18n="nav.certs">Certificates</a>
+      <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
+      <div class="lang">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Select language" aria-expanded="false" aria-controls="langMenu">
+          <span class="flag" id="langFlag" aria-hidden="true"></span>
+          <span id="langCode">EN</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <ul class="lang-menu" id="langMenu" aria-label="Select language" hidden>
+          <li><button type="button" data-lang="de"><span class="flag" data-flag="de" aria-hidden="true"></span>Deutsch</button></li>
+          <li><button type="button" data-lang="en"><span class="flag" data-flag="en" aria-hidden="true"></span>English</button></li>
+          <li><button type="button" data-lang="it"><span class="flag" data-flag="it" aria-hidden="true"></span>Italiano</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="timecode mono" aria-hidden="true"><span class="rec"></span> REC <span id="tc">00:00:00:00</span></div>
+    <h1 class="hero-title">
+      <span class="line">TIRED</span>
+      <span class="line accent">CUT<span class="cursor">_</span></span>
+    </h1>
+    <p class="hero-sub" data-i18n="hero.sub">Video editing &amp; postproduction. Clean structure, fast-paced storytelling and impactful sound design — for long-form and short-form.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary" data-i18n="hero.watch">Watch the work</a>
+      <a href="#contact" class="btn btn-ghost" data-i18n="hero.hire">Hire me</a>
+    </div>
+    <div class="track" aria-hidden="true">
+      <div class="track-ruler"><span class="track-label">TC</span><i>00:00</i><i>00:04</i><i>00:08</i><i>00:12</i><i>00:16</i><i>00:20</i></div>
+      <div class="track-row v"><span class="track-label">V1</span><i style="flex:3"></i><i style="flex:1.2"></i><i class="clip-keyframe" style="flex:2"></i><i style="flex:.6"></i><i style="flex:2.4"></i><i style="flex:1"></i></div>
+      <div class="track-row v2"><span class="track-label">V2</span><i style="flex:1.3"></i><i style="flex:2.6"></i><i style="flex:.8"></i><i style="flex:1.8"></i><i style="flex:1.2"></i><i style="flex:2.4"></i></div>
+      <div class="track-row a">
+        <span class="track-label">A1</span>
+        <svg class="track-speaker" viewBox="0 0 16 16" focusable="false"><path d="M2 6v4h3l4 3V3L5 6H2Zm9-.5a4 4 0 0 1 0 5m1.5-7a7 7 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <i style="flex:2"></i><i style="flex:2.5"></i><i style="flex:1"></i><i style="flex:3"></i><i style="flex:1.5"></i>
+      </div>
+      <div class="track-row wave"><span class="track-label">A2</span>
+        <i style="--level: 28%"></i><i style="--level: 52%"></i><i style="--level: 38%"></i><i style="--level: 82%"></i>
+        <i style="--level: 64%"></i><i style="--level: 35%"></i><i style="--level: 72%"></i><i style="--level: 94%"></i>
+        <i style="--level: 46%"></i><i style="--level: 60%"></i><i style="--level: 30%"></i><i style="--level: 76%"></i>
+        <i style="--level: 100%"></i><i style="--level: 58%"></i><i style="--level: 34%"></i><i style="--level: 68%"></i>
+        <i style="--level: 88%"></i><i style="--level: 42%"></i><i style="--level: 56%"></i><i style="--level: 26%"></i>
+        <i style="--level: 70%"></i><i style="--level: 92%"></i><i style="--level: 48%"></i><i style="--level: 32%"></i>
+        <i style="--level: 78%"></i><i style="--level: 54%"></i><i style="--level: 100%"></i><i style="--level: 40%"></i>
+      </div>
+      <div class="playhead"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section about">
+      <div class="section-head">
+        <span class="mono label" data-i18n="about.label">00 / Inside the Edit</span>
+        <h2 data-i18n="about.title">Hey, I'm Tobias.</h2>
+      </div>
+      <div class="about-copy">
+        <p data-i18n="about.p1">Ich bin 26 und der Kopf hinter TIRED CUT. Für mich ist Videoschnitt kein stupides Aneinanderreihen von Clips – es ist Psychologie, Rhythmus und Storytelling. Wenn Zuschauer nach 3 Sekunden wegklicken, hat der Editor seinen Job nicht gemacht. Ich sorge dafür, dass sie bleiben.</p>
+        <p data-i18n="about.p2">Ich arbeite vollkommen ortsunabhängig und flexibel. Kommunikation ist dabei alles: Ich spreche fließend Deutsch und Englisch (Fluent) und lerne im Alltag aktiv Italienisch, um meine Grundkenntnisse täglich weiter zu verbessern. Wenn du einen verlässlichen Editor suchst, der mitdenkt und deine Qualität aufs nächste Level hebt, bist du hier richtig.</p>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <span class="mono label" data-i18n="work.label">01 / Selected work</span>
+        <h2 data-i18n="work.title">Showcase</h2>
+      </div>
+
+      <div class="grid featured">
+        <article class="card" data-id="1k3b0vb7oQx6_V5U011sb6KBQHf8k0rlw">
+          <div class="player"></div>
+          <div class="card-body">
+            <span class="tag">Sound Design</span>
+            <h3>Cinematic Sound Design</h3>
+            <p data-i18n="c1.p">Impactful audio depth, layered SFX and dynamic transitions that carry the cut.</p>
+          </div>
+        </article>
+        <article class="card" data-id="1u4fNV0ywHQjQmSPUmgbie5bUOq96Lnoi">
+          <div class="player"></div>
+          <div class="card-body">
+            <span class="tag">Color Grading</span>
+            <h3>High-End Color Grading</h3>
+            <p data-i18n="c2.p">Premium color correction and atmospheric look development.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="subhead mono label" data-i18n="work.long">Long-form</div>
+      <div class="grid">
+        <article class="card" data-id="1DpWvA8n1H7QI7UMr4uvG1EB9Ap3WcnqV">
+          <div class="player"></div>
+          <div class="card-body">
+            <span class="tag">YouTube · Documentary</span>
+            <h3>Restaurants Who Got Worse</h3>
+            <p data-i18n="c3.p">Trial edit for a commentary / documentary channel — first 6:45 min. Pacing, B-roll and retention-focused structure.</p>
+          </div>
+        </article>
+        <article class="card" data-id="1EDMvYcZ7XA9VrmfzZnmjayj1yU2Ht3pq">
+          <div class="player"></div>
+          <div class="card-body">
+            <span class="tag">Gaming · Long</span>
+            <h3>Sekiro — Expectations vs. Reality</h3>
+            <p data-i18n="c4.p">Comedic gaming edit with timing-driven cuts, meme inserts and sound effects.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="subhead mono label" data-i18n="work.short">Short-form · 9:16</div>
+      <div class="grid shorts">
+        <article class="card vertical" data-id="18sTbE76lh8i3TH_JgEvaJfCHxsPaSGwS">
+          <div class="player"></div>
+          <div class="card-body">
+            <span class="tag">Short</span>
+            <h3>Sekiro — Expectations vs. Reality</h3>
+            <p data-i18n="c5.p">The same idea, condensed into a punchy short.</p>
+          </div>
+        </article>
+        <article class="card vertical" data-yt="30ZMV6WoAm4" data-id="1kDQPeAnvYtb4MeD4axChCoEl_9irtB2M">
+          <div class="player"></div>
+          <div class="card-body">
+            <span class="tag">YouTube Short</span>
+            <h3>Sekiro Gameplay Short</h3>
+            <p data-i18n-html="c6.p">Fast gameplay highlight built for vertical feeds. <a href="https://youtube.com/shorts/30ZMV6WoAm4" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <span class="mono label" data-i18n="skills.label">02 / What I do</span>
+        <h2 data-i18n="skills.title">Skills</h2>
+      </div>
+      <div class="skills">
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">01</span><span class="mono skill-code">A1</span></div>
+          <h3 data-i18n="skill.01.title">Full Post-Production (A–Z)</h3>
+          <p data-i18n="skill.01.text">Ich übernehme den kompletten Workflow. Von der Rohmaterial-Strukturierung über feinstes Storytelling bis zum fertigen Video. Egal welches Genre – ich cutte alles.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">02</span><span class="mono skill-code">A2</span></div>
+          <h3 data-i18n="skill.02.title">Advanced Audio Engineering</h3>
+          <p data-i18n="skill.02.text">Perfekt gesetzte, geschichtete Soundeffekte (SFX), präzises Musik-Editing und professionelles Mixing für akustische Tiefe, die den Schnitt trägt.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">03</span><span class="mono skill-code">V1</span></div>
+          <h3 data-i18n="skill.03.title">Color Grading &amp; Look Dev</h3>
+          <p data-i18n="skill.03.text">Professionelle Farbkorrektur und atmosphärische Look-Entwicklung in DaVinci Resolve für ein konsistentes, cineastisches Bild auf Premium-Niveau.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">04</span><span class="mono skill-code">V2</span></div>
+          <h3 data-i18n="skill.04.title">High-Retention Shorts</h3>
+          <p data-i18n="skill.04.text">Vertikaler Content (Shorts, Reels, TikTok) auf Anschlag. Timing-driven Comedy, packende Zoom-Ins, Memes und maßgeschneiderte, animierte Untertitel.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">05</span><span class="mono skill-code">G1</span></div>
+          <h3 data-i18n="skill.05.title">Tactical Gaming Edits</h3>
+          <p data-i18n="skill.05.text">Ob schnelle Shooter-Highlights, kompetitive Gameplays oder strukturierte Story-Formate – ich kenne die Gaming-Kultur und schneide exakt auf den Punkt.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">06</span><span class="mono skill-code">D1</span></div>
+          <h3 data-i18n="skill.06.title">Documentaries &amp; Commentary</h3>
+          <p data-i18n="skill.06.text">Tiefgründiger Content, der von Struktur lebt. Sauberes Pacing, durchdachter B-Roll-Einsatz und roter Faden für anspruchsvolle YouTube-Dokumentationen.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">07</span><span class="mono skill-code">M1</span></div>
+          <h3 data-i18n="skill.07.title">Modern Vlogs &amp; Lifestyle</h3>
+          <p data-i18n="skill.07.text">Schnelle, unsichtbare Schnitte, die den natürlichen Fluss beibehalten. Ich filtere die besten Momente heraus und baue eine packende Dynamik auf.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">08</span><span class="mono skill-code">R1</span></div>
+          <h3 data-i18n="skill.08.title">Commercial &amp; Real Estate</h3>
+          <p data-i18n="skill.08.text">Clean, edel und repräsentativ. Hochwertige Schnitte für Marken, Businesses oder Immobilien-Content, die sofort professionell und einladend wirken.</p>
+        </article>
+        <article class="skill">
+          <div class="skill-top"><span class="mono num">09</span><span class="mono skill-code">S1</span></div>
+          <h3 data-i18n="skill.09.title">Retention &amp; Strategy Focus</h3>
+          <p data-i18n="skill.09.text">Ich schneide nicht blind. Höhere Watchtime durch strategisch platzierte Hooks, smarte Pattern Interrupts und Fokus auf die YouTube-Analytics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tiktok" class="section tiktok-section">
+      <div class="tiktok-card">
+        <div class="tiktok-profile">
+          <img class="tiktok-logo" src="tiredclipper-logo.png" alt="TiredClipper TV Logo">
+          <span class="mono tiktok-handle">@tiredclipper_tv</span>
+          <span class="tiktok-niche" data-i18n="tiktok.niche">TikTok · Reality drama, gossip &amp; beef</span>
+        </div>
+        <div class="tiktok-content">
+          <div class="section-head">
+            <span class="mono label" data-i18n="tiktok.label">03 / Creator channel</span>
+            <h2 data-i18n="tiktok.title">Reality, cut to the point.</h2>
+          </div>
+          <p class="tiktok-description" data-i18n="tiktok.description">A short-form channel for reality drama, gossip and beef — produced by TIRED CUT.</p>
+          <p class="tiktok-founded mono">
+            <span data-i18n="tiktok.founded">Channel launched</span>
+            <time datetime="2026-11-28">28.11.2026</time>
+          </p>
+          <dl class="tiktok-stats">
+            <div class="tiktok-stat">
+              <dt data-i18n="tiktok.videos">Videos produced</dt>
+              <dd>38</dd>
+            </div>
+            <div class="tiktok-stat">
+              <dt data-i18n="tiktok.likes">Organic likes in the first week</dt>
+              <dd>1,750<span>+</span></dd>
+            </div>
+            <div class="tiktok-stat">
+              <dt data-i18n="tiktok.views">Video views</dt>
+              <dd>80K<span>+</span></dd>
+            </div>
+          </dl>
+          <a class="tiktok-cta" href="https://www.tiktok.com/@tiredclipper_tv" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="tiktok.cta">Visit the TikTok channel</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs" class="section">
+      <div class="section-head">
+        <span class="mono label" data-i18n="certs.label">04 / Qualifications</span>
+        <h2 data-i18n="certs.title">Certificates</h2>
+      </div>
+      <div class="certs">
+        <a class="cert" href="https://drive.google.com/file/d/1htRimbdUHLBzWJR1T2041fkUMZUsqlFD/view" target="_blank" rel="noopener">
+          <span class="cert-badge">DR20</span>
+          <span><strong>DaVinci Resolve 20 — Beginner's Guide</strong><small>Blackmagic Design · Certified User</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="cert" href="https://drive.google.com/file/d/1rm3KIF-8GZV96dIuBZ7mQNZ0yjgaEAIF/view" target="_blank" rel="noopener">
+          <span class="cert-badge">DR20</span>
+          <span><strong>DaVinci Resolve 20 — Editor's Guide</strong><small>Blackmagic Design · Certified User</small></span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <span class="mono label" data-i18n="contact.label">05 / Contact</span>
+    <h2 data-i18n-html="contact.title">Let's build something <span class="accent">engaging.</span></h2>
+    <p data-i18n="contact.p">Available for long-form and short-form workflows. Send me a message on Discord.</p>
+    <a class="btn btn-primary btn-lg" id="discord" href="https://discord.com/users/1460975125695434898" target="_blank" rel="noopener">
+      Add me on Discord: <span class="mono">tired0844</span>
+    </a>
+    <div class="foot mono">© <span id="year"></span> TIRED CUT</div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
