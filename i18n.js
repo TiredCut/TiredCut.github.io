@@ -39,7 +39,9 @@ const I18N = {
     "certs.label": "04 / Qualifications", "certs.title": "Certificates",
     "contact.label": "05 / Contact",
     "contact.title": 'Let\'s build something <span class="accent">engaging.</span>',
-    "contact.p": "Available for long-form and short-form workflows. Send me a message on Discord.",
+    "contact.p": "Available for long-form and short-form workflows. Get in touch via Discord or email.",
+    "contact.email": "Email me",
+    "contact.discord": "Add me on Discord:",
     "play": "Play: ",
   },
   de: {
@@ -75,7 +77,9 @@ const I18N = {
     "certs.label": "04 / Qualifikationen", "certs.title": "Zertifikate",
     "contact.label": "05 / Kontakt",
     "contact.title": 'Lass uns etwas <span class="accent">Packendes</span> erschaffen.',
-    "contact.p": "Verfügbar für Long-Form- und Short-Form-Projekte. Schreib mir einfach auf Discord.",
+    "contact.p": "Verfügbar für Long-Form- und Short-Form-Projekte. Schreib mir per Discord oder E-Mail.",
+    "contact.email": "E-Mail schreiben",
+    "contact.discord": "Auf Discord hinzufügen:",
     "play": "Abspielen: ",
   },
   it: {
@@ -111,7 +115,9 @@ const I18N = {
     "certs.label": "04 / Qualifiche", "certs.title": "Certificati",
     "contact.label": "05 / Contatto",
     "contact.title": 'Creiamo qualcosa di <span class="accent">coinvolgente.</span>',
-    "contact.p": "Disponibile per progetti long-form e short-form. Scrivimi un messaggio su Discord.",
+    "contact.p": "Disponibile per progetti long-form e short-form. Contattami su Discord o via e-mail.",
+    "contact.email": "Scrivimi un'e-mail",
+    "contact.discord": "Aggiungimi su Discord:",
     "play": "Riproduci: ",
   },
 };
