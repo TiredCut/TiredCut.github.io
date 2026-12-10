@@ -210,7 +210,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.8rem, 7vw
   box-shadow: 0 0 0 8px rgba(225,37,27,.055), 0 14px 40px rgba(0,0,0,.55); transition: opacity .25s;
 }
 .tiktok-profile:hover .tiktok-logo { opacity: 1; }
-.tiktok-handle { color: var(--red); font-size: 1rem; font-weight: 600; letter-spacing: .03em; }
+.tiktok-handle { color: var(--red); font-size: 1.05rem; font-weight: 600; letter-spacing: .03em; }
 .tiktok-niche { max-width: 20rem; color: #a7a29a; font-size: .82rem; }
 .tiktok-content .section-head { border-color: #29251d; margin-bottom: 1rem; }
 .tiktok-content .section-head::before { background: var(--red); box-shadow: 0 0 12px rgba(225,37,27,.3); }
@@ -218,7 +218,22 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.8rem, 7vw
 .tiktok-content h2 { color: #FDFBF7; font-size: clamp(2.4rem, 5vw, 4.5rem); }
 .tiktok-description { max-width: 42rem; color: #aaa59d; }
 .tiktok-founded { display: flex; align-items: baseline; gap: .55rem; margin-top: 1.15rem; color: #8d887f; font-size: .72rem; letter-spacing: .04em; }
-.tiktok-founded time { color: var(--red); }
+.tiktok-founded time {
+  color: var(--red); font-size: clamp(1rem, 1.5vw, 1.2rem); font-weight: 600;
+}
+.tiktok-handle, .tiktok-founded time {
+  position: relative; display: inline-block;
+}
+.tiktok-handle::after, .tiktok-founded time::after {
+  content: ""; position: absolute; right: 0; bottom: -.35em; left: 0; height: 2px;
+  background: linear-gradient(90deg, #9a2821, #ffb2ac 50%, #9a2821);
+  box-shadow: 0 0 8px rgba(225,37,27,.65);
+  transform: scaleX(.2); transform-origin: left center;
+  animation: tiktok-underline 1.8s ease-in-out infinite alternate;
+}
+@keyframes tiktok-underline {
+  to { transform: scaleX(1); }
+}
 .tiktok-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
 .tiktok-stat {
   padding: 1rem 1rem .9rem; border: 1px solid #9a2821; border-radius: 8px;
