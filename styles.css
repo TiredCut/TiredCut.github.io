@@ -284,6 +284,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.8rem, 7vw
 .contact h2 { max-width: 14ch; }
 .contact p { color: var(--muted); max-width: 30rem; }
 .contact-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; width: 100%; }
+.contact-actions .btn { text-transform: none; }
 .contact-email { flex-direction: column; gap: .4rem; }
 .contact-email .mono { font-size: .72rem; line-height: 1.35; overflow-wrap: anywhere; }
 .contact::before, .contact::after { content: ""; position: absolute; top: 1.5rem; width: 16px; height: 16px; opacity: .5; pointer-events: none; }
